@@ -2,6 +2,26 @@
 
 An interactive statistical dashboard built with **R and Shiny**. Users upload their own CSV or Excel workbook, select sheets and variables, and explore descriptive statistics, time-based patterns, distributions, and correlations.
 
+
+## Dashboard Preview
+
+<p align="center">
+  <img
+    src="./Screenshots/dashboard-overview.png"
+    alt="R Shiny Dashboard Overview"
+    width="100%"
+  />
+</p>
+
+### Daily Trend Analysis
+
+![Daily Trend](./Screenshots/daily-trend.png)
+
+### Correlation Analysis
+
+![Correlation Analysis](./Screenshots/correlation-analysis.png)
+
+
 > **Data privacy note:** This repository does not include a dataset. The application is designed for manual file upload. Do not upload confidential, personal, or organization-owned datasets to this public repository.
 
 ## Application Overview
