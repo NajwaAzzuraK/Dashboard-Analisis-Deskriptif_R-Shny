@@ -1,0 +1,20 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Local environment and credentials
+.Renviron
+.env
+.env.*
+
+# User-provided datasets and exported analysis files
+*.csv
+*.xlsx
+*.xls
+
+# Temporary files and logs
+*.log
+*.tmp
